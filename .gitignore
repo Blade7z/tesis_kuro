@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+.vite
+.vercel
+
+# artefactos de trabajo locales (no forman parte del sitio)
+reference/
+public/media-src/
+scripts/
+
+# sistema / editor
+.DS_Store
+Thumbs.db
+*.local
+npm-debug.log*

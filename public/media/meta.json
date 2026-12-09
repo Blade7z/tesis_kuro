@@ -1,0 +1,56 @@
+{
+ "hero": {
+  "w": 1672,
+  "h": 941,
+  "avg": "#4e4235",
+  "src": "/media/hero.webp"
+ },
+ "editorial": {
+  "w": 1600,
+  "h": 900,
+  "avg": "#716b5d",
+  "src": "/media/editorial.webp"
+ },
+ "terracotta": {
+  "w": 1600,
+  "h": 900,
+  "avg": "#7f471a",
+  "src": "/media/terracotta.webp"
+ },
+ "retail": {
+  "w": 1600,
+  "h": 1115,
+  "avg": "#555454",
+  "src": "/media/retail.webp"
+ },
+ "boutique": {
+  "w": 904,
+  "h": 925,
+  "avg": "#464a3d",
+  "src": "/media/boutique.webp"
+ },
+ "studio": {
+  "w": 1600,
+  "h": 900,
+  "avg": "#51554d",
+  "src": "/media/studio.webp"
+ },
+ "neutral": {
+  "w": 1600,
+  "h": 2068,
+  "avg": "#1d1d1d",
+  "src": "/media/neutral.webp"
+ },
+ "specimen": {
+  "w": 1600,
+  "h": 1318,
+  "avg": "#6d3c1a",
+  "src": "/media/specimen.webp"
+ },
+ "texture": {
+  "w": 922,
+  "h": 519,
+  "avg": "#293532",
+  "src": "/media/texture.webp"
+ }
+}
