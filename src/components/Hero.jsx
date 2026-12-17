@@ -52,17 +52,13 @@ export default function Hero() {
 
           <h1 className="mt-4 w-full max-w-[54rem]">
             <span className="rise" style={{ "--d": "0.3s" }}>
-              <span className="relative pb-[4%]">
+              <span>
                 <img
-                  src="/media/logo-lockup.png"
+                  src="/media/morphe-hero-wordmark.svg"
                   alt="Morphé Studio"
-                  width="1085"
-                  height="363"
+                  width="808"
+                  height="288"
                   className="h-auto w-full"
-                />
-                <span
-                  aria-hidden="true"
-                  className="absolute -right-[3%] bottom-0 aspect-[652/218] w-[34%] bg-piedra-100 [mask-mode:luminance] [mask-repeat:no-repeat] [mask-size:contain] [mask-image:url('/media/logo-studio-mask.png')]"
                 />
               </span>
             </span>
