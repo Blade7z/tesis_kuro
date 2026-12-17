@@ -11,10 +11,10 @@ export default function Manifesto() {
             <div className="mt-8 lg:sticky lg:top-28">
               <div data-reveal="left" className="relative">
                 <img
-                  src="/media/equipo-morphe.png"
+                  src="/media/fotokuro.jpeg"
                   alt="Retrato ilustrado de los cuatro integrantes de Morphé Studio"
-                  width="1122"
-                  height="1402"
+                  width="1174"
+                  height="1340"
                   loading="lazy"
                   decoding="async"
                   className="team-portrait h-auto w-full"
