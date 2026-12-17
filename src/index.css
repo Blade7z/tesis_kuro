@@ -110,6 +110,40 @@
     letter-spacing: -0.01em;
   }
 
+  .team-chart {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(3, auto);
+    position: relative;
+    isolation: isolate;
+    gap: 1.5rem clamp(1rem, 4vw, 3rem);
+  }
+
+  .team-chart > :is(:first-child, :last-child) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: min(100%, 25rem);
+  }
+
+  .team-chart::before,
+  .team-chart::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    background: var(--color-terra-500);
+  }
+
+  .team-chart::before {
+    inset: 1rem auto 1rem 50%;
+    width: 1px;
+  }
+
+  .team-chart::after {
+    grid-row: 2 / 3;
+    inset: 50% 25% auto;
+    height: 1px;
+  }
+
   .rule {
     height: 1px;
     width: 100%;

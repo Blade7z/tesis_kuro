@@ -190,23 +190,23 @@ export const services = [
 export const team = [
   {
     name: "Bill Chávez Briones",
-    role: "Cuentas y Gestión",
-    text: "Coordina proyectos, administra los recursos y mantiene la comunicación con los clientes.",
+    role: "Dirección Creativa · CEO",
+    text: "Define el concepto y la identidad visual de cada marca y desarrolla las propuestas creativas.",
   },
   {
     name: "Jorge Flores Huertas",
     role: "Marketing y Publicidad",
-    text: "Diseña las estrategias y campañas que ayudan a posicionar las marcas.",
+    text: "Diseña estrategias y campañas para posicionar las propuestas del estudio.",
   },
   {
     name: "Phebe Guerra Vicent",
-    role: "Dirección Creativa",
-    text: "Lidera el desarrollo de conceptos, la dirección de arte y las propuestas visuales.",
+    role: "Producción Audiovisual",
+    text: "Convierte las ideas en fotografías, videos y contenido visual.",
   },
   {
     name: "Dani Díaz Preciado",
-    role: "Producción Audiovisual",
-    text: "Coordina la producción fotográfica, audiovisual y de contenido visual.",
+    role: "Cuentas y Gestión",
+    text: "Gestiona proyectos, recursos, presupuestos y relaciones con clientes. Coordina el apoyo a las demás áreas.",
   },
 ];
 
