@@ -1,5 +1,5 @@
 import { manifesto, mission } from "../data.js";
-import { Arrow, Photo, SectionLabel } from "./UI.jsx";
+import { Arrow, SectionLabel } from "./UI.jsx";
 
 export default function Manifesto() {
   return (
@@ -10,12 +10,14 @@ export default function Manifesto() {
             <SectionLabel index="01">Quiénes somos</SectionLabel>
             <div className="mt-8 lg:sticky lg:top-28">
               <div data-reveal="left" className="relative">
-                <Photo
-                  image="neutral"
-                  ratio="3 / 4"
-                  sizes="(max-width: 1024px) 90vw, 32vw"
-                  className="w-full"
-                  imgClassName="grayscale-[35%]"
+                <img
+                  src="/media/equipo-morphe.jpeg"
+                  alt="Retrato ilustrado de los cuatro integrantes de Morphé Studio"
+                  width="1122"
+                  height="1402"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-auto w-full"
                 />
                 <div className="absolute inset-x-0 bottom-0 flex items-end justify-between bg-gradient-to-t from-oliva-950/90 to-transparent p-5">
                   <span className="eyebrow text-piedra-200">MORPHE © {new Date().getFullYear()}</span>
