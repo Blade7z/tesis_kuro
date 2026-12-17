@@ -1,4 +1,4 @@
-import { brand, images } from "../data.js";
+import { images } from "../data.js";
 import { Arrow, Seal } from "./UI.jsx";
 
 export default function Hero() {
@@ -50,24 +50,28 @@ export default function Hero() {
             <span className="eyebrow text-piedra-200">Moda · Retail · Audiovisual</span>
           </div>
 
-          <h1
-            aria-label="MORPHE"
-            className="display mt-4 text-[clamp(4.4rem,17.5vw,15rem)] leading-[0.8] text-piedra-50"
-          >
+          <h1 className="mt-4 w-full max-w-[54rem]">
             <span className="rise" style={{ "--d": "0.3s" }}>
-              <span>MORPHE</span>
+              <span className="relative pb-[4%]">
+                <img
+                  src="/media/logo-lockup.png"
+                  alt="Morphé Studio"
+                  width="1085"
+                  height="363"
+                  className="h-auto w-full"
+                />
+                <span
+                  aria-hidden="true"
+                  className="absolute -right-[3%] bottom-0 aspect-[652/218] w-[34%] bg-piedra-100 [mask-mode:luminance] [mask-repeat:no-repeat] [mask-size:contain] [mask-image:url('/media/logo-studio-mask.png')]"
+                />
+              </span>
             </span>
           </h1>
 
           <div className="mt-6 flex flex-col gap-7 lg:mt-8 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-2xl">
-              <div className="fade-up flex items-center gap-4" style={{ "--d": "0.95s" }}>
-                <span className="eyebrow text-piedra-300">Studio</span>
-                <span className="h-px w-10 bg-piedra-100/25" />
-                <span className="eyebrow text-piedra-300">{brand.tagline}</span>
-              </div>
               <p
-                className="display fade-up mt-3 text-[clamp(1.7rem,3.6vw,3rem)] leading-[1.05] text-piedra-100"
+                className="display fade-up text-[clamp(1.7rem,3.6vw,3rem)] leading-[1.05] text-piedra-100"
                 style={{ "--d": "1.05s" }}
               >
                 Ideas que <em className="italic-accent">toman forma</em>.
