@@ -53,13 +53,19 @@ export default function Hero() {
           <h1 className="mt-4 w-full max-w-[54rem]">
             <span className="rise" style={{ "--d": "0.3s" }}>
               <span>
-                <img
-                  src="/media/morphe-hero-wordmark.svg"
-                  alt="Morphé Studio"
-                  width="816"
-                  height="290"
-                  className="h-auto w-full"
-                />
+                <svg viewBox="0 0 752 278" role="img" aria-label="Morphé Studio" className="block w-full">
+                  <defs>
+                    {/* Use each PNG's highest-contrast channel as opacity on the photograph. */}
+                    <filter id="morphe-white" colorInterpolationFilters="sRGB">
+                      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -20 0 0 20 0" />
+                    </filter>
+                    <filter id="studio-white" colorInterpolationFilters="sRGB">
+                      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 -15 15 0" />
+                    </filter>
+                  </defs>
+                  <image href="/media/morphe-title.png" width="728" height="244" filter="url(#morphe-white)" />
+                  <image href="/media/studio-title.png" x="493" y="189" width="259" height="87" filter="url(#studio-white)" />
+                </svg>
               </span>
             </span>
           </h1>

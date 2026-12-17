@@ -11,7 +11,7 @@ export default function Manifesto() {
             <div className="mt-8 lg:sticky lg:top-28">
               <div data-reveal="left" className="relative">
                 <img
-                  src="/media/equipo-morphe.jpeg"
+                  src="/media/equipo-morphe.png"
                   alt="Retrato ilustrado de los cuatro integrantes de Morphé Studio"
                   width="1122"
                   height="1402"
@@ -19,10 +19,6 @@ export default function Manifesto() {
                   decoding="async"
                   className="h-auto w-full"
                 />
-                <div className="absolute inset-x-0 bottom-0 flex items-end justify-between bg-gradient-to-t from-oliva-950/90 to-transparent p-5">
-                  <span className="eyebrow text-piedra-200">MORPHE © {new Date().getFullYear()}</span>
-                  <span className="eyebrow text-piedra-300">Chiclayo</span>
-                </div>
               </div>
               <p className="mt-4 max-w-xs text-sm leading-relaxed text-piedra-400">
                 Un estudio que entiende la imagen como una forma de pensar la marca.
