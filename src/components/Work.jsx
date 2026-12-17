@@ -1,5 +1,6 @@
 import { portfolioUrl, projects, services } from "../data.js";
 import { Arrow, SectionLabel } from "./UI.jsx";
+import LoopBook from "./LoopBook.jsx";
 
 export default function Work() {
   return (
@@ -14,6 +15,7 @@ export default function Work() {
             Portafolio en Canva <Arrow className="h-4 w-4" />
           </a>
         </div>
+        <LoopBook />
         <div className="mt-10 grid gap-4 md:grid-cols-3">
           {projects.map(({ title, serviceId, text, credit }) => (
             <article key={title} data-reveal className="flex flex-col border border-piedra-100/15 bg-oliva-900 p-6 lg:p-8">

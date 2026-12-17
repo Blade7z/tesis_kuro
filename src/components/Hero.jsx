@@ -78,8 +78,8 @@ export default function Hero() {
               className="fade-up flex flex-wrap items-center gap-3"
               style={{ "--d": "1.2s" }}
             >
-              <a href="#trabajo" className="btn btn-solid">
-                Ver nuestro trabajo
+              <a href="#loop-book" className="btn btn-solid">
+                Ver Loop Book
                 <Arrow className="h-4 w-4" />
               </a>
               <a href="#contacto" className="btn btn-ghost">
