@@ -63,4 +63,4 @@ public/
 
 ## Créditos
 
-Equipo de MORPHE Studio: Bill Chávez Briones, Jorge Flores Huertas y Phebe Guerra Vicent.
+Equipo de MORPHE Studio: Bill Chávez Briones, Jorge Flores Huertas, Phebe Guerra Vicent y Dani Díaz Preciado.

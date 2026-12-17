@@ -72,6 +72,7 @@ export const projects = [
     title: "Colección Otoño",
     serviceId: "visual-studio",
     text: "Sesión fotográfica y video corto para presentar el lanzamiento de una colección de ropa.",
+    credit: "Producción audiovisual · Dani Díaz",
   },
   {
     title: "Rebranding de boutique",
@@ -201,6 +202,11 @@ export const team = [
     name: "Phebe Guerra Vicent",
     role: "Dirección Creativa",
     text: "Lidera el desarrollo de conceptos, la dirección de arte y las propuestas visuales.",
+  },
+  {
+    name: "Dani Díaz Preciado",
+    role: "Producción Audiovisual",
+    text: "Coordina la producción fotográfica, audiovisual y de contenido visual.",
   },
 ];
 
