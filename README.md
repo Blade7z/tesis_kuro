@@ -1,6 +1,6 @@
 # MORPHE Studio — Sitio web
 
-Sitio de **MORPHE Studio** (Chiclayo, Perú), construido con **Vite + React 19 + Tailwind CSS v4**. La página sigue el Producto Acreditable Final de Empresa del Diseño. El manual, la identidad visual y el archivo se pueden consultar en el panel de recursos del estudio.
+Sitio de **MORPHE Studio** (Chiclayo, Perú), construido con **Vite + React 19 + Tailwind CSS v4**. La página sigue el Producto Acreditable Final de Empresa del Diseño.
 
 ## Requisitos
 

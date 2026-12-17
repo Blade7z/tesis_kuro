@@ -16,9 +16,7 @@ export default function Footer() {
               data-reveal
               className="display mt-6 text-[clamp(2.9rem,6vw,6rem)] leading-[0.92] text-piedra-50"
             >
-              ¡Trabajemos
-              <br />
-              <em className="italic-accent">juntos</em>!
+              <em className="italic-accent">Contáctanos</em>
             </h2>
             <p className="mt-6 max-w-sm text-sm leading-relaxed text-piedra-300">
               Cuéntanos tu idea. Convirtamos tu marca en una propuesta que se vea, se sienta y se recuerde.
@@ -57,14 +55,6 @@ export default function Footer() {
                   </a>
                 </li>
               ))}
-              <li>
-                <a
-                  href="#recursos"
-                  className="link-line text-[0.78rem] text-piedra-300 transition-colors hover:text-piedra-50"
-                >
-                  Identidad y archivo
-                </a>
-              </li>
             </ul>
           </nav>
 

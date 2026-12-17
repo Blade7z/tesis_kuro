@@ -72,19 +72,16 @@ export const projects = [
     title: "Colección Otoño",
     serviceId: "visual-studio",
     text: "Sesión fotográfica y video corto para presentar el lanzamiento de una colección de ropa.",
-    credit: "Producción audiovisual · Dani Díaz",
   },
   {
     title: "Rebranding de boutique",
     serviceId: "brand-experience",
     text: "Nueva identidad visual y lineamientos para llevarla a las redes sociales de la boutique.",
-    credit: "Dirección creativa · Phebe Guerra",
   },
   {
     title: "Campaña de calzado",
     serviceId: "retail-impact",
     text: "Campaña digital con piezas pensadas para Instagram y TikTok.",
-    credit: "Estrategia · Jorge Flores",
   },
 ];
 

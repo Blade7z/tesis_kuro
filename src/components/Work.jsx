@@ -17,16 +17,13 @@ export default function Work() {
         </div>
         <LoopBook />
         <div className="mt-10 grid gap-4 md:grid-cols-3">
-          {projects.map(({ title, serviceId, text, credit }) => (
-            <article key={title} data-reveal className="flex flex-col border border-piedra-100/15 bg-oliva-900 p-6 lg:p-8">
-              <a href={`#${serviceId}`} className="eyebrow self-start text-terra-300 hover:underline">
+          {projects.map(({ title, serviceId, text }) => (
+            <article key={title} data-reveal className="border border-piedra-100/15 bg-oliva-900 p-6 lg:p-8">
+              <a href={`#${serviceId}`} className="eyebrow inline-block text-terra-300 hover:underline">
                 {services.find((service) => service.id === serviceId).name}
               </a>
               <h3 className="display mt-4 text-3xl leading-tight text-piedra-50">{title}</h3>
-              <p className="mt-3 flex-1 text-sm leading-relaxed text-piedra-300">{text}</p>
-              {credit && (
-                <p className="mt-6 border-t border-piedra-100/15 pt-4 text-xs text-piedra-300">{credit}</p>
-              )}
+              <p className="mt-3 text-sm leading-relaxed text-piedra-300">{text}</p>
             </article>
           ))}
         </div>
