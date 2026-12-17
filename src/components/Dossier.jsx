@@ -19,22 +19,21 @@ export default function Dossier({ onOpen }) {
       <div className="shell">
         <div className="flex flex-col gap-6 border-b border-oliva-900/15 pb-6 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <SectionLabel index="09" tone="light">
+            <SectionLabel tone="light">
               Dossier
             </SectionLabel>
             <h2
               data-reveal
               className="display mt-6 text-[clamp(2.6rem,5.4vw,5rem)] leading-[0.94]"
             >
-              El manual <em className="italic-accent text-terra-700">completo</em>.
+              El manual <em className="italic-accent text-terra-700">original</em>.
             </h2>
             <p
               data-reveal
               style={{ "--d": "120ms" }}
               className="mt-4 max-w-lg text-sm leading-relaxed text-oliva-800/75"
             >
-              Doce láminas que documentan la identidad, el propósito y la estrategia de
-              MORPHE Studio. Abre cualquier página para leerla en detalle.
+              Doce láminas de la primera versión de la identidad y estrategia de MORPHE Studio.
             </p>
           </div>
 
@@ -77,6 +76,8 @@ export default function Dossier({ onOpen }) {
                   alt={`Lámina ${page.page} del manual: ${page.title}`}
                   width="1400"
                   height="788"
+                  loading="lazy"
+                  decoding="async"
                   className="aspect-[16/9] w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                 />
                 <div className="absolute inset-0 bg-oliva-950/0 transition-colors duration-500 group-hover:bg-oliva-950/20" />

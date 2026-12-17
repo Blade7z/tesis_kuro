@@ -9,17 +9,25 @@ export default function Nav() {
   useLockBody(open);
 
   useEffect(() => {
+    const desktop = window.matchMedia("(min-width: 80rem)");
+    const closeOnDesktop = (event) => {
+      if (event.matches) setOpen(false);
+    };
     const onKey = (e) => {
       if (e.key === "Escape") setOpen(false);
     };
+    desktop.addEventListener("change", closeOnDesktop);
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    return () => {
+      desktop.removeEventListener("change", closeOnDesktop);
+      window.removeEventListener("keydown", onKey);
+    };
   }, []);
 
   return (
     <>
       <a
-        href="#manifiesto"
+        href="#contenido"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[120] focus:rounded-full focus:bg-piedra-100 focus:px-5 focus:py-3 focus:text-xs focus:font-semibold focus:uppercase focus:tracking-widest focus:text-oliva-900"
       >
         Saltar al contenido
@@ -35,6 +43,7 @@ export default function Nav() {
         <div className="shell flex h-[72px] items-center justify-between gap-6 lg:h-[84px]">
           <a
             href="#inicio"
+            onClick={() => setOpen(false)}
             className="group flex items-baseline gap-2.5"
             aria-label="MORPHE Studio — inicio"
           >
@@ -46,11 +55,12 @@ export default function Nav() {
             </span>
           </a>
 
-          <nav aria-label="Secciones" className="hidden items-center gap-7 lg:flex">
-            {navLinks.map((link) => (
+          <nav aria-label="Secciones" className="hidden items-center gap-5 xl:flex">
+            {navLinks.slice(0, -1).map((link) => (
               <a
                 key={link.id}
                 href={`#${link.id}`}
+                aria-current={active === link.id ? "location" : undefined}
                 className={`link-line relative text-[0.72rem] font-medium uppercase tracking-[0.16em] transition-colors ${
                   active === link.id
                     ? "text-terra-300"
@@ -72,7 +82,7 @@ export default function Nav() {
               aria-expanded={open}
               aria-controls="mobile-menu"
               aria-label={open ? "Cerrar menú" : "Abrir menú"}
-              className="relative grid h-10 w-10 place-items-center rounded-full border border-piedra-100/20 text-piedra-100 transition-colors hover:border-terra-400 hover:text-terra-300 lg:hidden"
+              className="relative grid h-10 w-10 place-items-center rounded-full border border-piedra-100/20 text-piedra-100 transition-colors hover:border-terra-400 hover:text-terra-300 xl:hidden"
             >
               <span className="sr-only">Menú</span>
               <span className="relative block h-3 w-4">
@@ -99,7 +109,7 @@ export default function Nav() {
 
       <div
         id="mobile-menu"
-        className={`fixed inset-0 z-[75] transition-all duration-500 lg:hidden ${
+        className={`fixed inset-0 z-[75] transition-all duration-500 xl:hidden ${
           open ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"
         }`}
         aria-hidden={!open}
@@ -109,7 +119,7 @@ export default function Nav() {
         <div
           className="absolute inset-0 opacity-20"
           style={{
-            backgroundImage: "url(/media/texture.webp)",
+            backgroundImage: open ? "url(/media/texture-sm.webp)" : undefined,
             backgroundSize: "cover",
             backgroundPosition: "center",
           }}
@@ -120,6 +130,7 @@ export default function Nav() {
               <a
                 key={link.id}
                 href={`#${link.id}`}
+                aria-current={active === link.id ? "location" : undefined}
                 onClick={() => setOpen(false)}
                 className="group flex items-baseline justify-between border-b border-piedra-100/10 py-3.5"
                 style={{
@@ -139,13 +150,6 @@ export default function Nav() {
           </nav>
 
           <div className="mt-10">
-            <a
-              href="#contacto"
-              onClick={() => setOpen(false)}
-              className="btn btn-solid w-full"
-            >
-              Hablemos de tu marca
-            </a>
             <div className="mt-8 flex items-center justify-between text-[0.65rem] uppercase tracking-[0.18em] text-piedra-400">
               <span>Chiclayo · Perú</span>
               <span>© 2026</span>

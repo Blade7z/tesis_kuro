@@ -10,7 +10,7 @@ export default function Identity() {
       <div className="shell">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
-            <SectionLabel index="03" tone="light">
+            <SectionLabel tone="light">
               Identidad
             </SectionLabel>
             <h2

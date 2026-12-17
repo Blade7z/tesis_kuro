@@ -4,7 +4,8 @@ import { SectionLabel } from "./UI.jsx";
 export default function Purpose() {
   return (
     <section
-      className="relative overflow-hidden border-t border-piedra-100/10 bg-oliva-950 py-24 lg:py-32"
+      id="proposito"
+      className="relative scroll-mt-24 overflow-hidden border-t border-piedra-100/10 bg-oliva-950 py-20 lg:py-28"
       aria-labelledby="proposito-title"
     >
       <div
@@ -19,7 +20,7 @@ export default function Purpose() {
       <div className="shell relative">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
-            <SectionLabel index="02">Propósito</SectionLabel>
+            <SectionLabel>Propósito</SectionLabel>
             <h2
               id="proposito-title"
               data-reveal

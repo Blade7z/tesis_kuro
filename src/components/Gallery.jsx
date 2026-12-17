@@ -10,7 +10,7 @@ export default function Gallery({ onOpen }) {
       <div className="shell">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
-            <SectionLabel index="05">Archivo visual</SectionLabel>
+            <SectionLabel>Archivo visual</SectionLabel>
             <h2
               data-reveal
               className="display mt-6 text-[clamp(2.8rem,6vw,5.6rem)] leading-[0.94] text-piedra-50"

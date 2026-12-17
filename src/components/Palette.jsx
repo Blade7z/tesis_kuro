@@ -10,7 +10,7 @@ export default function Palette() {
       <div className="shell">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
-            <SectionLabel index="04">Paleta</SectionLabel>
+            <SectionLabel>Paleta</SectionLabel>
             <h2
               data-reveal
               className="display mt-6 text-[clamp(2.6rem,5.4vw,5rem)] leading-[0.96] text-piedra-50"

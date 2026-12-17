@@ -37,13 +37,10 @@ export default function Hero() {
       </div>
 
       <div className="shell relative z-10 flex min-h-[100svh] flex-col justify-between pb-8 pt-28 lg:pb-10 lg:pt-36">
-        <div className="fade-up flex flex-col gap-2 sm:grid sm:grid-cols-3" style={{ "--d": "0.75s" }}>
+        <div className="fade-up flex flex-col gap-2 sm:flex-row sm:justify-between" style={{ "--d": "0.75s" }}>
           <div className="eyebrow text-piedra-300/80">Estudio creativo independiente</div>
           <div className="eyebrow text-piedra-300/80 sm:text-center">
             Chiclayo · Lambayeque · PE
-          </div>
-          <div className="eyebrow text-piedra-300/80 sm:text-right">
-            Manual de marca — {brand.year}
           </div>
         </div>
 
@@ -81,12 +78,12 @@ export default function Hero() {
               className="fade-up flex flex-wrap items-center gap-3"
               style={{ "--d": "1.2s" }}
             >
-              <a href="#archivo" className="btn btn-solid">
-                Ver archivo visual
+              <a href="#trabajo" className="btn btn-solid">
+                Ver nuestro trabajo
                 <Arrow className="h-4 w-4" />
               </a>
-              <a href="#manifiesto" className="btn btn-ghost">
-                Nuestro manifiesto
+              <a href="#contacto" className="btn btn-ghost">
+                Trabajemos juntos
               </a>
             </div>
           </div>

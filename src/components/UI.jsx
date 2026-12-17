@@ -155,9 +155,11 @@ export function SectionLabel({ index, children, tone = "dark" }) {
         tone === "light" ? "text-oliva-700/70" : "text-piedra-400"
       }`}
     >
-      <span className={tone === "light" ? "text-terra-700" : "text-terra-500"}>
-        {index}
-      </span>
+      {index && (
+        <span className={tone === "light" ? "text-terra-700" : "text-terra-500"}>
+          {index}
+        </span>
+      )}
       <span
         className="h-px w-8"
         style={{

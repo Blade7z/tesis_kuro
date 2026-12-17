@@ -1,5 +1,5 @@
 import { services } from "../data.js";
-import { Arrow, SectionLabel } from "./UI.jsx";
+import { Arrow, Photo, SectionLabel } from "./UI.jsx";
 
 export default function Services() {
   return (
@@ -10,7 +10,7 @@ export default function Services() {
       <div className="shell">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
-            <SectionLabel index="07">Servicios</SectionLabel>
+            <SectionLabel index="05">Qué ofrecemos</SectionLabel>
             <h2
               data-reveal
               className="display mt-6 text-[clamp(2.8rem,6vw,5.6rem)] leading-[0.94] text-piedra-50"
@@ -30,9 +30,10 @@ export default function Services() {
           {services.map((service, i) => (
             <article
               key={service.id}
+              id={service.id}
               data-reveal
               style={{ "--d": `${i * 90}ms` }}
-              className="group grid gap-5 border-t border-piedra-100/12 py-7 transition-colors duration-500 hover:border-terra-500/50 md:grid-cols-12 md:items-center md:gap-8 md:py-9"
+              className="group grid scroll-mt-24 gap-5 border-t border-piedra-100/12 py-7 transition-colors duration-500 hover:border-terra-500/50 md:grid-cols-12 md:items-center md:gap-8 md:py-9"
             >
               <div className="flex items-center justify-between md:col-span-1 md:block">
                 <span className="font-mono text-[0.7rem] text-piedra-500 transition-colors group-hover:text-terra-400">
@@ -53,13 +54,11 @@ export default function Services() {
               </p>
 
               <div className="relative overflow-hidden bg-oliva-950 md:col-span-3">
-                <img
-                  src={`/media/${service.image}.webp`}
-                  width="900"
-                  height="506"
-                  alt={`${service.name} — ${service.kicker}`}
-                  loading="lazy"
-                  className="aspect-[16/10] w-full object-cover grayscale transition-all duration-700 group-hover:scale-105 group-hover:grayscale-0"
+                <Photo
+                  image={service.image}
+                  alt=""
+                  sizes="(max-width: 767px) 92vw, (max-width: 1280px) 22vw, 270px"
+                  imgClassName="grayscale transition-all duration-700 group-hover:scale-105 group-hover:grayscale-0"
                 />
                 <div className="absolute inset-0 bg-oliva-950/25 transition-opacity duration-500 group-hover:opacity-0" />
               </div>

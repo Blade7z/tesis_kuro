@@ -2,31 +2,27 @@
 export const brand = {
   name: "MORPHE",
   suffix: "STUDIO",
-  city: "Chiclayo, Perú",
+  city: "Chiclayo, Lambayeque, Perú",
   year: "2026",
-  email: "hola@morphestudio.com",
-  instagram: "https://www.instagram.com/",
+  email: "hola@morphestudio.pe",
+  socialHandle: "@morphe.studio",
   tagline: "Ideas que toman forma.",
 };
 
 export const navLinks = [
-  { id: "manifiesto", label: "Manifiesto" },
-  { id: "identidad", label: "Identidad" },
-  { id: "archivo", label: "Archivo" },
-  { id: "mercado", label: "Mercado" },
-  { id: "servicios", label: "Servicios" },
+  { id: "manifiesto", label: "Quiénes somos" },
+  { id: "propuesta", label: "Propuesta de valor" },
   { id: "equipo", label: "Equipo" },
-  { id: "dossier", label: "Dossier" },
+  { id: "metodologia", label: "Metodología" },
+  { id: "servicios", label: "Servicios" },
+  { id: "trabajo", label: "Nuestro trabajo" },
+  { id: "mercado", label: "Clientes" },
+  { id: "contacto", label: "Contacto" },
 ];
 
 export const manifesto = {
   lead: "Las ideas tienen el poder de transformar la manera en que las marcas se comunican y conectan con las personas.",
   body: "En MORPHE damos forma a conceptos mediante la creatividad, el diseño estratégico y la producción audiovisual: propuestas visuales que comunican, transmiten identidad y generan impacto.",
-  stats: [
-    { value: "2026", label: "Edición del manual" },
-    { value: "04", label: "Áreas creativas" },
-    { value: "03", label: "Colores de marca" },
-  ],
 };
 
 export const purpose = [
@@ -62,7 +58,37 @@ export const mission = {
 };
 
 export const valueProp =
-  "Ayudamos a marcas de moda y retail a transformar su identidad en una propuesta auténtica y diferenciadora, conectar emocionalmente con sus consumidores y destacar en un mercado en constante evolución, mediante estrategias creativas de fotografía, marketing y publicidad que combinan innovación, dirección estética y una visión fresca del universo fashion.";
+  "Ayudamos a marcas de moda y retail a definir una identidad propia y conectar con sus clientes. Combinamos fotografía, dirección de arte, marketing y publicidad para que esa identidad se refleje en cada colección, campaña y lanzamiento.";
+
+export const process = [
+  { title: "Briefing", text: "Escuchamos a tu marca y conocemos su identidad, su público y sus objetivos para definir el rumbo creativo." },
+  { title: "Ideación", text: "Desarrollamos el concepto, la dirección de arte y la estrategia de comunicación. Revisamos la propuesta visual contigo antes de producir." },
+  { title: "Producción", text: "Convertimos la idea en fotografías, videos y piezas visuales. Coordinamos y supervisamos cada etapa." },
+  { title: "Entrega", text: "Recibes los materiales listos para publicar y te acompañamos durante el lanzamiento." },
+];
+
+export const projects = [
+  {
+    title: "Colección Otoño",
+    serviceId: "visual-studio",
+    text: "Sesión fotográfica y video corto para presentar el lanzamiento de una colección de ropa.",
+    credit: "Producción audiovisual · Dani Díaz",
+  },
+  {
+    title: "Rebranding de boutique",
+    serviceId: "brand-experience",
+    text: "Nueva identidad visual y lineamientos para llevarla a las redes sociales de la boutique.",
+    credit: "Dirección creativa · Phebe Guerra",
+  },
+  {
+    title: "Campaña de calzado",
+    serviceId: "retail-impact",
+    text: "Campaña digital con piezas pensadas para Instagram y TikTok.",
+    credit: "Estrategia · Jorge Flores",
+  },
+];
+
+export const portfolioUrl = "https://canva.link/vnzrvd1ahbhvirp";
 
 export const palette = {
   intro:
@@ -164,28 +190,23 @@ export const services = [
 export const team = [
   {
     name: "Bill Chávez Briones",
-    role: "Dirección Creativa · CEO",
-    area: "Dirección Creativa",
-    text: "Conceptualización, identidad visual y desarrollo de propuestas creativas.",
-    lead: true,
+    role: "Cuentas y Gestión",
+    text: "Coordina proyectos, administra los recursos y mantiene la comunicación con los clientes.",
   },
   {
     name: "Jorge Flores Huertas",
     role: "Marketing y Publicidad",
-    area: "Marketing y Publicidad",
-    text: "Posiciona las propuestas mediante estrategias y campañas.",
+    text: "Diseña las estrategias y campañas que ayudan a posicionar las marcas.",
   },
   {
     name: "Phebe Guerra Vicent",
-    role: "Producción Audiovisual",
-    area: "Producción Audiovisual",
-    text: "Materializa las ideas mediante fotografía, video y contenido visual.",
+    role: "Dirección Creativa",
+    text: "Lidera el desarrollo de conceptos, la dirección de arte y las propuestas visuales.",
   },
   {
     name: "Dani Díaz Preciado",
-    role: "Cuentas y Gestión",
-    area: "Cuentas y Gestión",
-    text: "Administra los proyectos, recursos, presupuestos y relaciones con los clientes. Facilita el funcionamiento de las demás áreas.",
+    role: "Producción Audiovisual",
+    text: "Coordina la producción fotográfica, audiovisual y de contenido visual.",
   },
 ];
 

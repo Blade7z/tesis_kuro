@@ -1,6 +1,6 @@
 # MORPHE Studio — Sitio web
 
-Sitio one-page para **MORPHE Studio** (Chiclayo, Perú), construido con **Vite + React 19 + Tailwind CSS v4**. Todo el contenido proviene del manual de marca del estudio: propósito, identidad, paleta, tipografía, archivo visual, mercado, servicios, equipo y dossier.
+Sitio de **MORPHE Studio** (Chiclayo, Perú), construido con **Vite + React 19 + Tailwind CSS v4**. La página sigue el Producto Acreditable Final de Empresa del Diseño. El manual, la identidad visual y el archivo se pueden consultar en el panel de recursos del estudio.
 
 ## Requisitos
 
@@ -43,7 +43,7 @@ public/
 
 - **Textos y datos**: `src/data.js` (`brand`, `manifesto`, `purpose`, `mission`, `palette`, `typography`, `market`, `services`, `team`, `gallery`, `dossier`).
 - **Fotos del archivo visual**: reemplaza los archivos en `public/media/` manteniendo los nombres, o cambia las rutas en `src/data.js`.
-- **Contacto**: `brand.email` y `brand.instagram` en `src/data.js` son **valores de ejemplo**. Cámbialos antes de publicar.
+- **Contacto**: `brand.email` y `brand.socialHandle` en `src/data.js` son datos de demostración. El formulario prepara un borrador en la aplicación de correo del visitante.
 - **Alt text**: las descripciones de las fotos se infirieron del manual; revísalas en `images` y `gallery` dentro de `src/data.js`.
 - **Metadatos / SEO**: `index.html` (título, descripción, Open Graph).
 

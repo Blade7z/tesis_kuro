@@ -7,7 +7,7 @@ export default function Manifesto() {
       <div className="shell">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-4">
-            <SectionLabel index="01">Manifiesto</SectionLabel>
+            <SectionLabel index="01">Quiénes somos</SectionLabel>
             <div className="mt-8 lg:sticky lg:top-28">
               <div data-reveal="left" className="relative">
                 <Photo
@@ -42,28 +42,17 @@ export default function Manifesto() {
                 {manifesto.body}
               </p>
               <a
-                href="#identidad"
+                href="#proposito"
                 data-reveal
                 style={{ "--d": "200ms" }}
                 className="group inline-flex items-center gap-3 self-start border-t border-piedra-100/15 pt-4 text-sm text-piedra-100 transition-colors hover:text-terra-300"
               >
-                Conoce la identidad
+                Conoce nuestro propósito
                 <Arrow className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </a>
             </div>
 
-            <div className="mt-14 grid grid-cols-3 gap-4 border-y border-piedra-100/12 py-8 sm:gap-8">
-              {manifesto.stats.map((stat, i) => (
-                <div key={stat.label} data-reveal style={{ "--d": `${i * 90}ms` }}>
-                  <div className="display text-[clamp(2rem,4vw,3.4rem)] text-terra-300">{stat.value}</div>
-                  <div className="eyebrow mt-2 text-[0.58rem] text-piedra-400 sm:text-[0.65rem]">
-                    {stat.label}
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-14 grid gap-10 md:grid-cols-2">
+            <div className="mt-14 grid gap-10 border-t border-piedra-100/12 pt-8 md:grid-cols-2">
               <div data-reveal>
                 <div className="eyebrow flex items-center gap-3 text-piedra-400">
                   <span className="text-terra-500">A</span>
