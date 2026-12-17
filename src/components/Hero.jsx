@@ -50,24 +50,22 @@ export default function Hero() {
             <span className="eyebrow text-piedra-200">Moda · Retail · Audiovisual</span>
           </div>
 
-          <h1 className="mt-4 w-full max-w-[54rem]">
-            <span className="rise" style={{ "--d": "0.3s" }}>
-              <span>
-                <svg viewBox="0 0 752 278" role="img" aria-label="Morphé Studio" className="block w-full">
-                  <defs>
-                    {/* Use each PNG's highest-contrast channel as opacity on the photograph. */}
-                    <filter id="morphe-white" colorInterpolationFilters="sRGB">
-                      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -20 0 0 20 0" />
-                    </filter>
-                    <filter id="studio-white" colorInterpolationFilters="sRGB">
-                      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 -15 15 0" />
-                    </filter>
-                  </defs>
-                  <image href="/media/morphe-title.png" width="728" height="244" filter="url(#morphe-white)" />
-                  <image href="/media/studio-title.png" x="493" y="189" width="259" height="87" filter="url(#studio-white)" />
-                </svg>
-              </span>
-            </span>
+          <h1 className="fade-up mt-4 w-full max-w-[752px]" style={{ "--d": "0.3s" }}>
+            <svg viewBox="0 0 752 278" role="img" aria-label="Morphé Studio" className="block w-full">
+              <defs>
+                {/* Convert tint to opacity, then soften subpixel edges from the PNGs. */}
+                <filter id="morphe-white" colorInterpolationFilters="sRGB">
+                  <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -23.2 0 0 23.11 0" />
+                  <feGaussianBlur stdDeviation="0.32" />
+                </filter>
+                <filter id="studio-white" colorInterpolationFilters="sRGB">
+                  <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 -20.4 20.36 0" />
+                  <feGaussianBlur stdDeviation="0.32" />
+                </filter>
+              </defs>
+              <image href="/media/morphe-title.png" width="728" height="244" filter="url(#morphe-white)" />
+              <image href="/media/studio-title.png" x="493" y="189" width="259" height="87" filter="url(#studio-white)" />
+            </svg>
           </h1>
 
           <div className="mt-6 flex flex-col gap-7 lg:mt-8 lg:flex-row lg:items-end lg:justify-between">

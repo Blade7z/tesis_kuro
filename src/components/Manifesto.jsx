@@ -17,7 +17,7 @@ export default function Manifesto() {
                   height="1402"
                   loading="lazy"
                   decoding="async"
-                  className="h-auto w-full"
+                  className="team-portrait h-auto w-full"
                 />
               </div>
               <p className="mt-4 max-w-xs text-sm leading-relaxed text-piedra-400">
