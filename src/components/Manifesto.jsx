@@ -11,7 +11,7 @@ export default function Manifesto() {
             <div className="mt-8 lg:sticky lg:top-28">
               <div data-reveal="left" className="relative">
                 <img
-                  src="/media/fotokuro.jpeg"
+                  src="/media/fotokuro-sin-fondo.webp"
                   alt="Retrato ilustrado de los cuatro integrantes de Morphé Studio"
                   width="1174"
                   height="1340"
