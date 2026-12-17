@@ -1,4 +1,4 @@
-import { brand, navLinks } from "../data.js";
+import { brand, navLinks, team } from "../data.js";
 import { Arrow, SectionLabel } from "./UI.jsx";
 import ContactForm from "./ContactForm.jsx";
 
@@ -87,7 +87,7 @@ export default function Footer() {
         <div className="flex flex-col gap-2 border-t border-piedra-100/10 py-6 text-[0.66rem] uppercase tracking-[0.14em] text-piedra-500 sm:flex-row sm:items-center sm:justify-between">
           <span>© {brand.year} MORPHE Studio</span>
           <span className="normal-case tracking-normal text-piedra-500">
-            Manual de marca: Bill Chávez · Jorge Flores · Phebe Guerra · Dani Díaz
+            {team.map(({ name }) => name).join(" · ")}
           </span>
         </div>
       </div>

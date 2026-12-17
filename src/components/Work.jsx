@@ -21,8 +21,10 @@ export default function Work() {
                 {services.find((service) => service.id === serviceId).name}
               </a>
               <h3 className="display mt-4 text-3xl leading-tight text-piedra-50">{title}</h3>
-              <p className="mb-6 mt-3 text-sm leading-relaxed text-piedra-300">{text}</p>
-              <p className="mt-auto border-t border-piedra-100/15 pt-4 text-xs text-piedra-300">{credit}</p>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-piedra-300">{text}</p>
+              {credit && (
+                <p className="mt-6 border-t border-piedra-100/15 pt-4 text-xs text-piedra-300">{credit}</p>
+              )}
             </article>
           ))}
         </div>

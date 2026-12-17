@@ -7,9 +7,9 @@ export default function Team() {
       <div className="shell">
         <SectionLabel index="03">El equipo</SectionLabel>
         <h2 data-reveal className="display mt-5 text-[clamp(2.8rem,6vw,5.5rem)] leading-[0.95] text-piedra-50">
-          Cuatro miradas, un <em className="italic-accent">estudio</em>.
+          Tres miradas, un <em className="italic-accent">estudio</em>.
         </h2>
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid gap-4 md:grid-cols-3">
           {team.map((member, index) => (
             <article
               key={member.name}

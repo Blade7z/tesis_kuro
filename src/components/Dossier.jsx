@@ -26,19 +26,19 @@ export default function Dossier({ onOpen }) {
               data-reveal
               className="display mt-6 text-[clamp(2.6rem,5.4vw,5rem)] leading-[0.94]"
             >
-              El manual <em className="italic-accent text-terra-700">original</em>.
+              El manual <em className="italic-accent text-terra-700">de marca</em>.
             </h2>
             <p
               data-reveal
               style={{ "--d": "120ms" }}
               className="mt-4 max-w-lg text-sm leading-relaxed text-oliva-800/75"
             >
-              Doce láminas de la primera versión de la identidad y estrategia de MORPHE Studio.
+              Una selección de láminas sobre la identidad y la estrategia de MORPHE Studio.
             </p>
           </div>
 
           <div className="flex items-center gap-2">
-            <span className="eyebrow mr-2 text-oliva-800/50">12 láminas</span>
+            <span className="eyebrow mr-2 text-oliva-800/50">{dossier.length} láminas</span>
             <button
               type="button"
               onClick={() => scrollBy(-1)}
@@ -82,7 +82,7 @@ export default function Dossier({ onOpen }) {
                 />
                 <div className="absolute inset-0 bg-oliva-950/0 transition-colors duration-500 group-hover:bg-oliva-950/20" />
                 <span className="absolute left-3 top-3 inline-flex items-center gap-2 rounded-full border border-piedra-100/25 bg-oliva-950/55 px-3 py-1.5 font-mono text-[0.6rem] text-piedra-100 backdrop-blur-sm">
-                  {String(page.page).padStart(2, "0")} / 12
+                  {String(i + 1).padStart(2, "0")} / {dossier.length}
                 </span>
                 <span className="absolute bottom-3 right-3 grid h-9 w-9 place-items-center rounded-full border border-piedra-100/30 bg-oliva-950/55 text-piedra-100 backdrop-blur-sm transition-colors group-hover:border-terra-400 group-hover:text-terra-300">
                   <Arrow className="h-4 w-4" />

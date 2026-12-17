@@ -72,7 +72,6 @@ export const projects = [
     title: "Colección Otoño",
     serviceId: "visual-studio",
     text: "Sesión fotográfica y video corto para presentar el lanzamiento de una colección de ropa.",
-    credit: "Producción audiovisual · Dani Díaz",
   },
   {
     title: "Rebranding de boutique",
@@ -202,11 +201,6 @@ export const team = [
     name: "Phebe Guerra Vicent",
     role: "Dirección Creativa",
     text: "Lidera el desarrollo de conceptos, la dirección de arte y las propuestas visuales.",
-  },
-  {
-    name: "Dani Díaz Preciado",
-    role: "Producción Audiovisual",
-    text: "Coordina la producción fotográfica, audiovisual y de contenido visual.",
   },
 ];
 
@@ -388,7 +382,6 @@ export const gallery = [
 ];
 
 export const dossier = [
-  { page: 1, title: "Portada", kicker: "Equipo fundador" },
   { page: 2, title: "Propósito", kicker: "Círculo dorado" },
   { page: 3, title: "Manifiesto", kicker: "Propósito empresarial" },
   { page: 4, title: "Misión y visión", kicker: "Valores" },
@@ -398,7 +391,6 @@ export const dossier = [
   { page: 8, title: "Oportunidades", kicker: "Moda y retail en Chiclayo" },
   { page: 9, title: "Demanda", kicker: "Servicios especializados" },
   { page: 10, title: "Servicios", kicker: "Visual · Brand · Retail" },
-  { page: 11, title: "Organigrama", kicker: "Cuatro áreas" },
   { page: 12, title: "Cierre", kicker: "MORPHE Studio" },
 ];
 

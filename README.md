@@ -63,4 +63,4 @@ public/
 
 ## Créditos
 
-Contenido y dirección de marca: Bill Chávez Briones, Jorge Flores Huertas, Phebe Guerra Vicent y Dani Díaz Preciado.
+Equipo de MORPHE Studio: Bill Chávez Briones, Jorge Flores Huertas y Phebe Guerra Vicent.
