@@ -56,8 +56,8 @@ export default function Hero() {
                 <img
                   src="/media/morphe-hero-wordmark.svg"
                   alt="Morphé Studio"
-                  width="808"
-                  height="288"
+                  width="816"
+                  height="290"
                   className="h-auto w-full"
                 />
               </span>

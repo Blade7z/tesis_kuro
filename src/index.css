@@ -394,6 +394,25 @@
   transform: none;
 }
 
+.loop-book {
+  background: radial-gradient(ellipse at top right, #433329 0%, transparent 55%), var(--color-oliva-900);
+}
+
+.loop-book-page {
+  animation: loop-book-page-in 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes loop-book-page-in {
+  from {
+    opacity: 0.35;
+    transform: translateX(var(--page-offset));
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
 .no-scroll {
   overflow: hidden;
 }
