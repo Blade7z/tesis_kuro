@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { navLinks } from "../data.js";
 import { useActiveSection, useLockBody, useScrolled } from "../hooks.js";
+import Wordmark from "./Wordmark.jsx";
 
 export default function Nav() {
   const [open, setOpen] = useState(false);
@@ -44,15 +45,10 @@ export default function Nav() {
           <a
             href="#inicio"
             onClick={() => setOpen(false)}
-            className="group flex items-baseline gap-2.5"
-            aria-label="MORPHE Studio — inicio"
+            className="block shrink-0 py-1 transition-opacity hover:opacity-80"
+            aria-label="Morphé Studio — inicio"
           >
-            <span className="display text-[1.55rem] tracking-[0.02em] text-piedra-50 transition-colors group-hover:text-terra-300 lg:text-[1.75rem]">
-              MORPHE
-            </span>
-            <span className="eyebrow hidden text-[0.6rem] text-piedra-400 transition-colors group-hover:text-terra-400 sm:block">
-              Studio
-            </span>
+            <Wordmark className="block w-32 lg:w-36" />
           </a>
 
           <nav aria-label="Secciones" className="hidden items-center gap-5 xl:flex">
